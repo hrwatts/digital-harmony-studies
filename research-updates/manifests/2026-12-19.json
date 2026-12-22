@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "manifest_format": "compact-v2",
+  "repository": "hrwatts/digital-harmony-studies",
+  "logical_date": "2026-12-19",
+  "result": "no_qualifying_material",
+  "generator": {
+    "name": "repository-steward",
+    "version": "0.3.0"
+  },
+  "base_sha": "bb5008f62bd07639e134baa405cbd0f742312d4b",
+  "configuration_sha256": "sha256:2dff33bc59298fe299a97c292cd139599c7e4d96b4bc7b72f46b0c421ffdce27",
+  "plan_sha256": "sha256:e4b8322d850d1479282b89413e5ef19555ed57a69bc4eb217a26483662314248",
+  "files": [
+    {
+      "path": "research-updates/2026/2026-12-19.md",
+      "sha256": "sha256:898a6b1dc727db015d8b53b35e8e05dba3cd88511f549182bba94310b3edf491",
+      "bytes": 347
+    },
+    {
+      "path": "research-updates/index.md",
+      "sha256": "sha256:fb9be21825f96b78041b02903d5ee75678d8959176e9de613228698ba144a7ec",
+      "bytes": 265
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "arxiv-digital-harmony",
+      "source_type": "arxiv",
+      "retrieved_at": "2026-12-19T12:35:44.342Z",
+      "request_sha256": "sha256:313e03fe6aa7d7d4889b63d61bd77f93c4e9f1e814fc2965953752cb1da7ebef",
+      "response_sha256": "sha256:856e581b3a422af3fd29a7b5fc0df9122262aa1018926e5a6019f3ea8a765a47",
+      "response_bytes": 211127
+    },
+    {
+      "source_id": "crossref-digital-harmony",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:35:44.251Z",
+      "request_sha256": "sha256:70ad49256e08b3d8e31a73b11d369afd3490b970b8ec7e0bafbe7eaaa56138e8",
+      "response_sha256": "sha256:d9f9e3d35e91a2c99f2e20081146202d9ff658d007658b352b418af86c1ec0ad",
+      "response_bytes": 1017121
+    },
+    {
+      "source_id": "crossref-digital-harmony",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:35:47.043Z",
+      "request_sha256": "sha256:470a3945d82d2872983b566cd74d7a280599d2e0973e4a314403f52db944ed19",
+      "response_sha256": "sha256:988fd017694573e50d4c1c89d41ff629f6c7146a48ab86dc63a6af36d8783c86",
+      "response_bytes": 940899
+    },
+    {
+      "source_id": "crossref-digital-harmony",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:35:49.297Z",
+      "request_sha256": "sha256:3574062894f349602c9fc834a32fab5ef8157acb2668055049726a93d8f03473",
+      "response_sha256": "sha256:8cab0f9ec87d47de86bb1d6c758446a1d346a0702eaf445afccfed3cf9314ccc",
+      "response_bytes": 1177840
+    },
+    {
+      "source_id": "crossref-digital-harmony",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:35:51.456Z",
+      "request_sha256": "sha256:637d84992514a861f686ed55025e10430cd7684d2bf28676008731343b742cfb",
+      "response_sha256": "sha256:93d9c89c2cd57c491e249eaa94b56857c7e4aeb838538405e98cc4488bbdb4c6",
+      "response_bytes": 1174647
+    },
+    {
+      "source_id": "crossref-digital-harmony",
+      "source_type": "crossref",
+      "retrieved_at": "2026-12-19T12:35:53.653Z",
+      "request_sha256": "sha256:ae9a063bb2ec87f3083e4daccb1d1ec57a5a45cb88c7ca2ef44748959fc3c9ac",
+      "response_sha256": "sha256:801d16bcb780cec3de06082310f29de2289489de1dd440741843de919a3ac94f",
+      "response_bytes": 1420097
+    }
+  ],
+  "selection": {
+    "evaluated": 600,
+    "accepted": 0,
+    "rejected": 600,
+    "rejected_by_reason": {
+      "older_than_maximum_age": 600
+    }
+  },
+  "accepted_items": [],
+  "evidence": {
+    "store": "repository-steward",
+    "plan_path": "2026-12-19/hrwatts-digital-harmony-studies/plans/2dff33bc59298fe299a97c292cd139599c7e4d96b4bc7b72f46b0c421ffdce27/plan.json",
+    "snapshots_path": "2026-12-19/hrwatts-digital-harmony-studies/snapshots",
+    "retained_snapshots": 6,
+    "retained_decisions": 600,
+    "content_sha256": "sha256:e4b8322d850d1479282b89413e5ef19555ed57a69bc4eb217a26483662314248"
+  }
+}
